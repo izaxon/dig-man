@@ -2,6 +2,10 @@
 
 A Commodore 64 game I wrote in 1984, published by Bug-Byte in 1985. The whole game is 6502/6510 machine code — I wrote it entirely in assembler. On 30 November 2026 I recovered it from the original cassette, 41 years later.
 
+[![DIG MAN gameplay in VICE](images/gameplay.gif)](media/digman-gameplay.mp4)
+
+A short looping clip of the recovered game running in VICE — Dig Man digging tunnels for bombs, crosses and bonuses. Click the GIF for the full 1:43 recording (`media/digman-gameplay.mp4`).
+
 ![DIG MAN in the centre of the maze, with hunters approaching](images/gameplay.png)
 
 ![DIG MAN digging tunnels, with bombs, crosses and random bonuses visible](images/gameplay-digging.png)
@@ -84,6 +88,8 @@ The 29,680-byte image also contains the strings `TV INVASION`, `HATS` and `THE R
 | `analysis/FINDINGS.md` | Measured notes from the 24:40 WAV. |
 | `analysis/*.png` | Pulse histograms, period-vs-time plots and waveform zooms. |
 | `tools/decode_cbm_tape.py` | Decoder used to turn the inverted 1530USB WAV into a TAP. |
+| `media/digman-gameplay.mp4` | Full 1:43 VICE recording of the recovered game (H.264). |
+| `images/gameplay.gif` | 10-second looping clip from that recording. |
 | `images/` | Photos and screenshots from the recovery. |
 
 The original cassette recording is not stored in the git tree (it is about 135 MB). It is attached, unchanged, to the [v1.0 GitHub release](https://github.com/izaxon/dig-man/releases/tag/v1.0) as [`digman-cassette-sideA-48kHz.wav`](https://github.com/izaxon/dig-man/releases/download/v1.0/digman-cassette-sideA-48kHz.wav) (48 kHz mono 16-bit PCM, 24 minutes 40 seconds). The same release also includes the `.prg` and `.tap` files.
