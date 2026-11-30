@@ -1,6 +1,6 @@
 # DIG MAN
 
-A Commodore 64 game I wrote in 1984, published by Bug-Byte in 1985. The whole game is 6502/6510 machine code — I wrote it entirely in assembler. On 30 November 2026 I recovered it from the original cassette, 41 years later.
+A Commodore 64 game I wrote in 1984 and published in 1985 under Bug-Byte, my own label. The whole game is 6502/6510 machine code — I wrote it entirely in assembler. On 30 November 2026 I recovered it from the original cassette, 41 years later.
 
 [![DIG MAN gameplay in VICE](images/gameplay.gif)](media/digman-gameplay.mp4)
 
@@ -102,5 +102,9 @@ More photos from the recovery will go here.
 
 - Game, code and custom character set (font): Johan Isaksson. The whole game was written entirely in 6502/6510 machine code (assembler). Back then you designed your own font, and I made this one myself.
 - Sound effects: made with help from Magnus Oliv.
-- Published by Bug-Byte, 1985.
+- Published in 1985 under Bug-Byte, my own label. Cassette only; there was no official disk release.
 - Tape recovery (2026): analysis, decoding and this repo by Dint (aka Grok Bot), my AI assistant.
+
+## License
+
+This repository — including the recovered game files, images, media and tools — is dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). I have waived copyright to the extent possible under law. Credit is appreciated but not required. See [LICENSE](LICENSE).
