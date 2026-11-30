@@ -16,7 +16,7 @@ The first attempt was only about 55 seconds long and overdriven. FinalTAP report
 
 ![FinalTAP: Recognition FAIL, 0 files](images/finaltap-fail.png)
 
-I then recorded a full 24 minute 40 second WAV of the side. My AI assistant Dint analysed the recording and found two things conventional tools had missed:
+I then recorded a full 24 minute 40 second WAV of the side. Dint (aka Grok Bot), my AI assistant, analysed the recording and found two things conventional tools had missed:
 
 1. The 1530USB signal is inverted (the waveform is AC-coupled).
 2. The pulses run about 20% long, almost certainly because of a slow, worn datasette belt: about 443 / 605 / 805 µs instead of the official 360 / 520 / 690 µs.
@@ -86,7 +86,7 @@ The 29,680-byte image also contains the strings `TV INVASION`, `HATS` and `THE R
 | `tools/decode_cbm_tape.py` | Decoder used to turn the inverted 1530USB WAV into a TAP. |
 | `images/` | Photos and screenshots from the recovery. |
 
-The 24:40 source WAV is not in this repository (it is about 135 MB).
+The original cassette recording is not stored in the git tree (it is about 135 MB). It is attached, unchanged, to the [v1.0 GitHub release](https://github.com/izaxon/dig-man/releases/tag/v1.0) as [`digman-cassette-sideA-48kHz.wav`](https://github.com/izaxon/dig-man/releases/download/v1.0/digman-cassette-sideA-48kHz.wav) (48 kHz mono 16-bit PCM, 24 minutes 40 seconds). The same release also includes the `.prg` and `.tap` files.
 
 ## More photos
 
@@ -97,4 +97,4 @@ More photos from the recovery will go here.
 - Game, code and custom character set (font): Johan Isaksson. The whole game was written entirely in 6502/6510 machine code (assembler). Back then you designed your own font, and I made this one myself.
 - Sound effects: made with help from Magnus Oliv.
 - Published by Bug-Byte, 1985.
-- Tape recovery in 2026, with help from my AI assistant Dint.
+- Tape recovery (2026): analysis, decoding and this repo by Dint (aka Grok Bot), my AI assistant.
